@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streo Hearts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="" width="100">
+        <input type="text" placeholder="Search for your favourite song">
+        <a href="#">Premium</a>
+        <a href="#">Support</a>
+        <a href="#">Contact</a>
+        <button>Login</button>
+    </header>
+    <hr>
+    <br>
+
+    <div id="main">
+        <div id="left">
+            <div style="display: flex; align-items: center; justify-content: space-between; font-size: 16px; padding: 12px;">
+                <p>Your Library</p>
+                <p>+</p>
+            </div>
+
+            <div style="border: 1px solid black; padding: 10px; background-color: #d96969d1; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                <h2>Create your first playlist</h2>
+                <h3>It's easy, we'll help you </h3>
+                <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+            </div>
+            <div style="border: 1px solid black; padding: 10px; background-color: #d96969d1; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                <h2>Create your first playlist</h2>
+                <h3>It's easy, we'll help you </h3>
+                <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+            </div>
+            <div style="border: 1px solid black; padding: 10px; background-color: #d96969d1; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                <h2>Create your first playlist</h2>
+                <h3>It's easy, we'll help you </h3>
+                <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+            </div>
+            <div style="border: 1px solid black; padding: 10px; background-color: #d96969d1; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                <h2>Create your first playlist</h2>
+                <h3>It's easy, we'll help you </h3>
+                <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+            </div>
+            <div style="border: 1px solid black; padding: 10px; background-color: #d96969d1; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                <h2>Create your first playlist</h2>
+                <h3>It's easy, we'll help you </h3>
+                <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+            </div>
+
+        </div>
+
+        <div id="right">
+            <h1 style="text-align: center;">Trending Songs</h1>
+
+            <div id="list1">
+                <div class="song"> 
+                    <img src="song1.jpeg" alt="">
+                    <p>Tu itni khoobsurat hai</p>
+                    <p>Rahat Fateh Ali khan</p>
+                    <audio src="song1.mp3" class="song1"></audio>
+                    <button onclick="playMusic('song1','Tu itni khoobsurat h')">
+                        <img src="play-button.png" width="50" class="song1" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song2.jpeg" alt="">
+                    <p>Pal Pal dil ke pass</p>
+                    <p>Arun Singh</p>
+                    <audio src="song2.mp3" class="song2"></audio>
+                    <button onclick="playMusic('song2','Pal Pal dil ke pass')">
+                        <img src="play-button.png" width="50" class="song2" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song1.jpeg" alt="">
+                    <p>Tu itni khoobsurat hai</p>
+                    <p>Rahat Fateh Ali khan</p>
+                    <audio src="song1.mp3" class="song3"></audio>
+                    <button onclick="playMusic('song1','Tu itni khoobsurat h')">
+                        <img src="play-button.png" width="50" class="song3" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song2.jpeg" alt="">
+                    <p>Pal Pal dil ke pass</p>
+                    <p>Arun Singh</p>
+                    <audio src="song2.mp3" class="song4"></audio>
+                    <button onclick="playMusic('song2','Pal Pal dil ke pass')">
+                        <img src="play-button.png" width="50" class="song4" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song1.jpeg" alt="">
+                    <p>Tu itni khoobsurat hai</p>
+                    <p>Rahat Fateh Ali khan</p>
+                    <audio src="song1.mp3" class="song5"></audio>
+                    <button onclick="playMusic('song1','Tu itni khoobsurat h')">
+                        <img src="play-button.png" width="50" class="song5" alt="">
+                    </button>
+                </div>
+
+            </div>
+
+            <div id="list1">
+                <div class="song">
+                    <img src="song1.jpeg" alt="">
+                    <p>Tu itni khoobsurat hai</p>
+                    <p>Rahat Fateh Ali khan</p>
+                    <audio src="song1.mp3" class="song6"></audio>
+                    <button onclick="playMusic('song1','Tu itni khoobsurat h')">
+                        <img src="play-button.png" width="50" class="song6" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song2.jpeg" alt="">
+                    <p>Pal Pal dil ke pass</p>
+                    <p>Arun Singh</p>
+                    <audio src="song2.mp3" class="song7"></audio>
+                    <button onclick="playMusic('song2','Pal Pal dil ke pass')">
+                        <img src="play-button.png" width="50" class="song7" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song1.jpeg" alt="">
+                    <p>Tu itni khoobsurat hai</p>
+                    <p>Rahat Fateh Ali khan</p>
+                    <audio src="song1.mp3" class="song8"></audio>
+                    <button onclick="playMusic('song1','Tu itni khoobsurat h')">
+                        <img src="play-button.png" width="50" class="song8" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song2.jpeg" alt="">
+                    <p>Pal Pal dil ke pass</p>
+                    <p>Arun Singh</p>
+                    <audio src="song2.mp3" class="song9"></audio>
+                    <button onclick="playMusic('song2','Pal Pal dil ke pass')">
+                        <img src="play-button.png" width="50" class="song9" alt="">
+                    </button>
+                </div>
+
+                <div class="song">
+                    <img src="song1.jpeg" alt="">
+                    <p>Tu itni khoobsurat hai</p>
+                    <p>Rahat Fateh Ali khan</p>
+                    <audio src="song1.mp3" class="song10"></audio>
+                    <button onclick="playMusic('song1','Tu itni khoobsurat h')">
+                        <img src="play-button.png" width="50" class="song10" alt="">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="player">
+        <p id="sname">Your song name appears here</p>
+        <button onclick="pauseMusic()">
+            <img src="play-button.png" width="50" class="song1" id="player-btn">
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
